@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vacation Booking Form</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.png">
+
+</head>
+<body>
+
+  <div class="container">
+ 
+    <div class="header">
+      <h1>Book Your Dream Vacation</h1>
+    </div>
+
+    <div class="form-box">
+      <form id="bookingForm">
+
+        <!--Destination-->
+        <fieldset>
+          <legend>Destination</legend>
+          <select id="destination" name="destination">
+            <option value="">Choose a destination</option>
+            <option value="Paris, France">Paris, France</option>
+            <option value="Bali, Indonesia">Bali, Indonesia</option>
+            <option value="Tokyo, Japan">Tokyo, Japan</option>
+            <option value="Maldives">Maldives</option>
+            <option value="New York City, USA">New York City, USA</option>
+          </select>
+          <span class="error" id="destinationError"></span>
+        </fieldset>
+
+       <!--Departure Date-->
+        <fieldset>
+          <legend>Departure Date</legend>
+          <input type="date" id="departureDate" name="departureDate">
+          <span class="error" id="dateError"></span>
+        </fieldset>
+
+        <!--Number of Travelers-->
+        <fieldset>
+          <legend>Number of Travelers</legend>
+          <input type="number" id="travelers" name="travelers">
+          <span class="error" id="travelersError"></span>
+        </fieldset>
+
+       <!--submit button-->
+      <button type="submit">Find My Vacation</button>
+
+      </form>
+
+      <!--script src-->
+      <script src="js/validation.js" defer></script>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="page-footer"> 
+    GitHub Repository: 
+    <a href="https://github.com/Gurpinder1340/Vacation-Booking-Form.git" target="_blank">
+      https://github.com/Gurpinder1340/Vacation-Booking-Form.git
+    </a>
+  </footer>
+
+</body>
+</html>
